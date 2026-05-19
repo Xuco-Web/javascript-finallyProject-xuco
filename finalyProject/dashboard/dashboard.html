@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ka">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dashboard - Motora</title>
+        <link rel="stylesheet" href="../MainFolder/FinallyProject.css">
+        <link rel="stylesheet" href="dashboard.css">
+        <script src="../MainFolder/api.js" defer></script>
+        <script src="dashboard.js" defer></script>
+    </head>
+    <body>
+
+        <header class="navbar">
+            <div class="logo"> Motora Dashboard <span>.</span></div>
+            <button class="logout-btn" id="logoutBtn">გასვლა</button>
+        </header>
+
+
+        <main class="dash-container">
+            <h2> AUTO!</h2><br>
+
+            
+            <form class="crud-form" id="carForm">
+
+                <input type="hidden" id="editIndex"> 
+                <input type="text" id="carBrand" placeholder="მარკა (მაგ: bmw)" required>
+                <input type="text" id="carName" placeholder="მოდელის სახელი" required>
+                <input type="number" id="carPrice" placeholder="ფასი ($)" required>
+                <input type="text" id="carImage" placeholder="სურათის ლინკი" required>
+                <button type="submit" class="btn-primary" id="formSubmitBtn"> დამატება </button>
+
+            </form>
+            <table class="dash-table">
+                <thead>
+                    <tr>
+                        <th> სურათი </th>
+                        <th> მარკა </th>
+                        <th> სახელი </th>
+                        <th> ფასი </th>
+                        <th> მოქმედება </th>
+                    </tr>
+                </thead>
+
+                <tbody id="dash-table-body"></tbody>
+            </table><br>
+
+            <a href="../MainFolder/FinallyProject.html" class="back-link"> მთავარ
+                გვერდზე გადასვლა</a>
+        </main>
+
+
+    </body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ka">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Motora</title>
+        <link rel="stylesheet" href="FinallyProject.css">
+        <script src="api.js" defer></script>
+        <script src="FinallyProject.js" defer></script>
+    </head>
+    <body>
+
+        <header class="navbar">
+            <div class="logo">Motora<span>.</span></div>
+            <button class="btn-primary" id="addCar">+ დამატება</button>
+        </header>
+
+
+        <section class="filter-section">
+            <div class="filter-box">
+
+                <select id="brand-select">
+                    <option value="all">ყველა მარკა</option>
+                    <option value="bmw">BMW</option>
+                    <option value="porsche">Porsche</option>
+                </select>
+                
+                <input type="number" id="price-input" placeholder="მაქს. ფასი ($)">
+                <button class="btn-primary">ძებნა</button>
+            </div>
+        </section>
+
+
+        <main class="catalog">
+            <div id="loader" style="display: none; text-align: center; color: #ff3838; font-weight: bold; margin: 20px;">იტვირთება... </div>
+            <div class="cars-grid" id="cars-container"></div>
+        </main>
+
+    </body>
+</html>
